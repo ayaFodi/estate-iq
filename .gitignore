@@ -1,0 +1,77 @@
+# --- Secrets & local config ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+.streamlit/secrets.toml
+*.pem
+*.key
+id_rsa*
+*.p12
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Virtual environments ---
+venv/
+.venv/
+**/.venv/
+env/
+
+# --- Test / tooling caches ---
+.pytest_cache/
+.hypothesis/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- ML weights & vector stores ---
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.safetensors
+*.h5
+*.pkl
+rag_service/models/
+rag_service/chroma_db/
+training/checkpoints/
+
+# --- Datasets & generated outputs (demo_images/ is tracked) ---
+data/train/
+data/test/
+data/*.zip
+*.zip
+labeling/batches/
+labeling/batches_test/
+labeling/*.csv
+training/manifests/train.csv
+training/manifests/val.csv
+training/manifests/test.csv
+training/reports/
+
+# --- Logs ---
+*.log
+rag_service/*.log
+
+# --- IDE / OS ---
+.cursor/
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+.DS_Store
+Desktop.ini

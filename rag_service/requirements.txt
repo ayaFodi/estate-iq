@@ -1,0 +1,16 @@
+# Docker only — local development uses the project root requirements.txt:
+#   pip install -r requirements.txt
+#
+# On Windows, if llama-cpp-python fails to build:
+#   pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+fastapi
+uvicorn[standard]
+python-dotenv
+pyyaml
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+chromadb
+llama-cpp-python

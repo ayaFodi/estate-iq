@@ -1,0 +1,6 @@
+# Docker only — local development uses the project root requirements.txt:
+#   pip install -r requirements.txt
+streamlit
+requests
+python-dotenv
+groq

@@ -1,0 +1,642 @@
+[
+  {
+    "id": "L101",
+    "property_type": "apartment",
+    "location": "Tel Aviv - Florentin",
+    "price": "2,180,000",
+    "rooms": 3,
+    "size_sqm": 72,
+    "features": [
+      "balcony",
+      "renovated kitchen",
+      "elevator",
+      "near light rail"
+    ],
+    "summary": "3 room apartment in Florentin with balcony, renovated kitchen and elevator.",
+    "description": "A renovated 3 room apartment in Florentin, Tel Aviv, 72 sqm, with a small balcony, elevator and updated kitchen. Located close to the light rail route, cafes and nightlife. Limited street parking in the area."
+  },
+  {
+    "id": "L102",
+    "property_type": "apartment",
+    "location": "Tel Aviv - Old North",
+    "price": "3,050,000",
+    "rooms": 3,
+    "size_sqm": 84,
+    "features": [
+      "parking",
+      "elevator",
+      "storage",
+      "quiet street"
+    ],
+    "summary": "3 room Old North apartment with parking, elevator and storage.",
+    "description": "Well-maintained 3 room apartment in the Old North of Tel Aviv, 84 sqm, with registered parking, elevator and storage. Quiet residential street near shops, schools and public transport. Kitchen is functional but not newly renovated."
+  },
+  {
+    "id": "L103",
+    "property_type": "apartment",
+    "location": "Tel Aviv - Montefiore",
+    "price": "2,620,000",
+    "rooms": 3,
+    "size_sqm": 79,
+    "features": [
+      "balcony",
+      "secure parking",
+      "renovated bathroom",
+      "near employment district"
+    ],
+    "summary": "3 room Montefiore apartment with balcony, parking and renovated bathroom.",
+    "description": "3 room apartment in Tel Aviv's Montefiore area, 79 sqm, including balcony, secure parking and renovated bathroom. Good access to employment centers and public transport, with moderate street noise during work hours."
+  },
+  {
+    "id": "L104",
+    "property_type": "apartment",
+    "location": "Tel Aviv - City Center",
+    "price": "2,450,000",
+    "rooms": 2.5,
+    "size_sqm": 68,
+    "features": [
+      "shared shelter",
+      "renovated kitchen",
+      "no parking",
+      "walk-up building"
+    ],
+    "summary": "2.5 room central Tel Aviv apartment with renovated kitchen but no parking.",
+    "description": "Compact 2.5 room apartment in central Tel Aviv, 68 sqm, renovated kitchen and access to shared shelter. Walk-up building without elevator or parking, but very close to cafes, buses and shopping streets."
+  },
+  {
+    "id": "L201",
+    "property_type": "apartment",
+    "location": "Haifa - Carmel",
+    "price": "1,340,000",
+    "rooms": 3,
+    "size_sqm": 74,
+    "features": [
+      "sea view",
+      "balcony",
+      "parking",
+      "renovated"
+    ],
+    "summary": "3 room Carmel apartment with sea view, balcony and parking.",
+    "description": "Renovated 3 room apartment on the Carmel in Haifa, 74 sqm, with open sea view, balcony and parking. Quiet building near bus routes and local schools."
+  },
+  {
+    "id": "L202",
+    "property_type": "apartment",
+    "location": "Haifa - Bat Galim",
+    "price": "1,090,000",
+    "rooms": 2,
+    "size_sqm": 52,
+    "features": [
+      "partial sea view",
+      "near beach",
+      "old building",
+      "no elevator"
+    ],
+    "summary": "2 room Bat Galim apartment near the beach with partial sea view.",
+    "description": "2 room apartment in Bat Galim, Haifa, 52 sqm, near the beach with partial sea view. Older walk-up building, no elevator, suitable for buyers prioritizing coastal access over modern amenities."
+  },
+  {
+    "id": "L203",
+    "property_type": "apartment",
+    "location": "Netanya - Ir Yamim",
+    "price": "2,050,000",
+    "rooms": 4,
+    "size_sqm": 105,
+    "features": [
+      "sea view",
+      "balcony",
+      "elevator",
+      "underground parking"
+    ],
+    "summary": "4 room Ir Yamim apartment with sea view balcony and underground parking.",
+    "description": "4 room apartment in Netanya Ir Yamim, 105 sqm, high floor with sea view balcony, elevator and underground parking. Newer tower near beach access and shopping center."
+  },
+  {
+    "id": "L204",
+    "property_type": "apartment",
+    "location": "Ashkelon - Marina",
+    "price": "1,520,000",
+    "rooms": 3,
+    "size_sqm": 88,
+    "features": [
+      "marina view",
+      "large balcony",
+      "parking",
+      "needs cosmetic refresh"
+    ],
+    "summary": "3 room Ashkelon marina apartment with large balcony and parking.",
+    "description": "3 room apartment near Ashkelon marina, 88 sqm, with large balcony, marina and partial sea view, and parking. Interior is usable but needs cosmetic refresh."
+  },
+  {
+    "id": "L301",
+    "property_type": "house",
+    "location": "Kfar Saba",
+    "price": "3,750,000",
+    "rooms": 6,
+    "size_sqm": 180,
+    "features": [
+      "garden",
+      "garage",
+      "home office",
+      "near schools"
+    ],
+    "summary": "6 room Kfar Saba family house with garden, garage and home office.",
+    "description": "Family 6 room house in Kfar Saba, 180 sqm, with landscaped garden, garage and separate home office. Established neighborhood close to schools, parks and community services."
+  },
+  {
+    "id": "L302",
+    "property_type": "house",
+    "location": "Ramat Gan",
+    "price": "3,450,000",
+    "rooms": 5,
+    "size_sqm": 155,
+    "features": [
+      "small garden",
+      "covered parking",
+      "storage",
+      "older kitchen"
+    ],
+    "summary": "5 room Ramat Gan house with small garden, covered parking and storage.",
+    "description": "Detached 5 room house in Ramat Gan, 155 sqm, with small garden, covered parking and storage. Good family location near schools; kitchen is older and may need updating."
+  },
+  {
+    "id": "L303",
+    "property_type": "house",
+    "location": "Hod Hasharon",
+    "price": "4,150,000",
+    "rooms": 6,
+    "size_sqm": 205,
+    "features": [
+      "large garden",
+      "two parking spaces",
+      "safe room",
+      "renovated kitchen"
+    ],
+    "summary": "6 room Hod Hasharon house with large garden, safe room and renovated kitchen.",
+    "description": "Renovated 6 room house in Hod Hasharon, 205 sqm, with large garden, safe room, two parking spaces and modern kitchen. Quiet street close to schools and parks."
+  },
+  {
+    "id": "L304",
+    "property_type": "house",
+    "location": "Modiin",
+    "price": "3,200,000",
+    "rooms": 5,
+    "size_sqm": 145,
+    "features": [
+      "patio",
+      "roof terrace",
+      "near schools",
+      "energy efficient"
+    ],
+    "summary": "5 room Modiin house with patio, roof terrace and school access.",
+    "description": "Modern 5 room house in Modiin, 145 sqm, with patio, roof terrace and energy-efficient systems. Planned neighborhood with good school access and green spaces."
+  },
+  {
+    "id": "L401",
+    "property_type": "villa",
+    "location": "Caesarea",
+    "price": "8,900,000",
+    "rooms": 6,
+    "size_sqm": 320,
+    "features": [
+      "pool",
+      "sea view",
+      "garden",
+      "smart home"
+    ],
+    "summary": "6 room Caesarea villa with pool, sea view and smart-home systems.",
+    "description": "Luxury 6 room villa in Caesarea, 320 sqm, with private pool, panoramic sea view, landscaped garden and smart-home system. Premium residential area near golf and coastline."
+  },
+  {
+    "id": "L402",
+    "property_type": "villa",
+    "location": "Herzliya Pituach",
+    "price": "12,500,000",
+    "rooms": 7,
+    "size_sqm": 410,
+    "features": [
+      "heated pool",
+      "basement gym",
+      "private elevator",
+      "near marina"
+    ],
+    "summary": "7 room Herzliya Pituach villa with heated pool, elevator and basement gym.",
+    "description": "High-end villa in Herzliya Pituach, 410 sqm, with heated pool, private elevator, basement gym and proximity to the marina. No explicit sea view stated in the listing."
+  },
+  {
+    "id": "L403",
+    "property_type": "villa",
+    "location": "Raanana",
+    "price": "7,200,000",
+    "rooms": 6,
+    "size_sqm": 285,
+    "features": [
+      "pool",
+      "garden",
+      "guest suite",
+      "quiet neighborhood"
+    ],
+    "summary": "6 room Raanana villa with pool, garden and guest suite.",
+    "description": "Spacious 6 room villa in Raanana, 285 sqm, with pool, garden and separate guest suite. Quiet upscale neighborhood, but no sea view and less resort-style than coastal villas."
+  },
+  {
+    "id": "L404",
+    "property_type": "villa",
+    "location": "Zichron Yaakov",
+    "price": "6,800,000",
+    "rooms": 7,
+    "size_sqm": 300,
+    "features": [
+      "pool",
+      "mountain view",
+      "wine cellar",
+      "large plot"
+    ],
+    "summary": "7 room Zichron Yaakov villa with pool, mountain view and wine cellar.",
+    "description": "7 room villa in Zichron Yaakov, 300 sqm, with pool, mountain view, wine cellar and large plot. Luxury feel, but inland rather than coastal."
+  },
+  {
+    "id": "L501",
+    "property_type": "office",
+    "location": "Tel Aviv - Railway District",
+    "price": "9,500 / month",
+    "rooms": null,
+    "size_sqm": 120,
+    "features": [
+      "open plan",
+      "meeting rooms",
+      "elevator",
+      "train access"
+    ],
+    "summary": "120 sqm Tel Aviv office with open plan, meeting rooms and train access.",
+    "description": "Office space for lease near the Tel Aviv railway district, 120 sqm, open-plan layout with two meeting rooms, elevator access and 24/7 building security."
+  },
+  {
+    "id": "L502",
+    "property_type": "office",
+    "location": "Ramat Gan - Bursa",
+    "price": "8,800 / month",
+    "rooms": null,
+    "size_sqm": 115,
+    "features": [
+      "open workspace",
+      "private office",
+      "kitchenette",
+      "high floor"
+    ],
+    "summary": "115 sqm Bursa office with open workspace, private office and kitchenette.",
+    "description": "115 sqm office in Ramat Gan Bursa district with open workspace, one private office, kitchenette and high-floor city view. Good access to train and business services."
+  },
+  {
+    "id": "L503",
+    "property_type": "office",
+    "location": "Tel Aviv - Sarona",
+    "price": "13,500 / month",
+    "rooms": null,
+    "size_sqm": 135,
+    "features": [
+      "premium lobby",
+      "meeting rooms",
+      "parking",
+      "fiber internet"
+    ],
+    "summary": "135 sqm Sarona office with premium lobby, parking and fiber internet.",
+    "description": "Premium 135 sqm office in Tel Aviv Sarona area with meeting rooms, fiber internet, parking and managed lobby. Higher rent level than standard open-plan offices."
+  },
+  {
+    "id": "L504",
+    "property_type": "office",
+    "location": "Petah Tikva - Kiryat Arye",
+    "price": "7,200 / month",
+    "rooms": null,
+    "size_sqm": 128,
+    "features": [
+      "open plan",
+      "server room",
+      "parking",
+      "near highway"
+    ],
+    "summary": "128 sqm Kiryat Arye office with open plan, server room and parking.",
+    "description": "128 sqm office in Petah Tikva Kiryat Arye with open-plan area, small server room and parking. Practical location near highway and train, less central than Tel Aviv."
+  },
+  {
+    "id": "L601",
+    "property_type": "retail",
+    "location": "Jerusalem - City Center",
+    "price": "6,200 / month",
+    "rooms": null,
+    "size_sqm": 65,
+    "features": [
+      "street frontage",
+      "high foot traffic",
+      "storefront windows",
+      "cafe potential"
+    ],
+    "summary": "65 sqm Jerusalem retail unit with street frontage and cafe potential.",
+    "description": "Retail unit in downtown Jerusalem, 65 sqm, with wide storefront windows, street frontage and high pedestrian traffic. Suitable for a cafe or boutique subject to business licensing."
+  },
+  {
+    "id": "L602",
+    "property_type": "retail",
+    "location": "Tel Aviv - Dizengoff",
+    "price": "14,000 / month",
+    "rooms": null,
+    "size_sqm": 82,
+    "features": [
+      "corner frontage",
+      "outdoor seating",
+      "basement storage",
+      "busy street"
+    ],
+    "summary": "82 sqm Dizengoff corner retail space with outdoor seating and storage.",
+    "description": "Corner retail space on Dizengoff, Tel Aviv, 82 sqm, with outdoor seating area and basement storage. Strong visibility and evening traffic, higher rent than secondary streets."
+  },
+  {
+    "id": "L603",
+    "property_type": "retail",
+    "location": "Haifa - Lower City",
+    "price": "4,800 / month",
+    "rooms": null,
+    "size_sqm": 55,
+    "features": [
+      "street frontage",
+      "air conditioning",
+      "near port",
+      "small shop"
+    ],
+    "summary": "55 sqm Haifa lower-city retail unit with frontage and air conditioning.",
+    "description": "Compact 55 sqm retail unit in Haifa lower city with street frontage and air conditioning, close to port-area offices. Better suited for small shop or service business than a full restaurant."
+  },
+  {
+    "id": "L604",
+    "property_type": "retail",
+    "location": "Rishon LeZion",
+    "price": "5,900 / month",
+    "rooms": null,
+    "size_sqm": 70,
+    "features": [
+      "shopping street",
+      "display window",
+      "rear storage",
+      "renovated"
+    ],
+    "summary": "70 sqm Rishon retail unit with display window, storage and renovation.",
+    "description": "Renovated 70 sqm retail unit on a Rishon LeZion shopping street with display window and rear storage. Moderate foot traffic and easy loading access."
+  },
+  {
+    "id": "L701",
+    "property_type": "industrial",
+    "location": "Ashdod",
+    "price": "18,000 / month",
+    "rooms": null,
+    "size_sqm": 600,
+    "features": [
+      "loading dock",
+      "high ceiling",
+      "near port",
+      "truck access"
+    ],
+    "summary": "600 sqm Ashdod warehouse with loading dock, high ceiling and port access.",
+    "description": "Industrial warehouse in Ashdod, 600 sqm, with loading dock, 8 meter ceiling height and truck access. Minutes from the seaport and main highway."
+  },
+  {
+    "id": "L702",
+    "property_type": "industrial",
+    "location": "Petah Tikva",
+    "price": "22,500 / month",
+    "rooms": null,
+    "size_sqm": 850,
+    "features": [
+      "three phase power",
+      "office mezzanine",
+      "fenced yard",
+      "manufacturing"
+    ],
+    "summary": "850 sqm Petah Tikva industrial facility with three-phase power and yard.",
+    "description": "Light industrial facility in Petah Tikva, 850 sqm, with three-phase power, office mezzanine and fenced yard. Suitable for manufacturing or logistics."
+  },
+  {
+    "id": "L703",
+    "property_type": "industrial",
+    "location": "Modiin Logistics Park",
+    "price": "31,000 / month",
+    "rooms": null,
+    "size_sqm": 1200,
+    "features": [
+      "logistics center",
+      "multiple docks",
+      "high bay",
+      "highway access"
+    ],
+    "summary": "1200 sqm Modiin logistics center with multiple docks and high-bay storage.",
+    "description": "Large logistics unit in Modiin, 1200 sqm, with multiple loading docks, high-bay storage and direct highway access. More suitable for distribution than light manufacturing."
+  },
+  {
+    "id": "L704",
+    "property_type": "industrial",
+    "location": "Haifa Bay",
+    "price": "16,500 / month",
+    "rooms": null,
+    "size_sqm": 540,
+    "features": [
+      "loading bay",
+      "workshop area",
+      "near port",
+      "older roof"
+    ],
+    "summary": "540 sqm Haifa Bay warehouse with loading bay and workshop area.",
+    "description": "Older 540 sqm warehouse in Haifa Bay with loading bay, workshop area and port proximity. Roof requires maintenance planning but site access is strong."
+  },
+  {
+    "id": "L801",
+    "property_type": "apartment",
+    "location": "Beer Sheva - University Area",
+    "price": "780,000",
+    "rooms": 3,
+    "size_sqm": 70,
+    "features": [
+      "near university",
+      "parking",
+      "student demand",
+      "basic condition"
+    ],
+    "summary": "3 room Beer Sheva apartment near university with parking and student demand.",
+    "description": "Affordable 3 room apartment in Beer Sheva, 70 sqm, with parking. Popular with students and faculty, close to Ben-Gurion University; interior condition is basic."
+  },
+  {
+    "id": "L802",
+    "property_type": "apartment",
+    "location": "Beer Sheva - Dalet",
+    "price": "690,000",
+    "rooms": 2,
+    "size_sqm": 52,
+    "features": [
+      "near university",
+      "renovated bathroom",
+      "rental demand",
+      "no elevator"
+    ],
+    "summary": "2 room Dalet apartment near university with renovated bathroom.",
+    "description": "Budget 2 room apartment in Beer Sheva Dalet, 52 sqm, near university bus lines, renovated bathroom and rental demand. No elevator and older common areas."
+  },
+  {
+    "id": "L803",
+    "property_type": "apartment",
+    "location": "Haifa - Neve Shaanan",
+    "price": "890,000",
+    "rooms": 3,
+    "size_sqm": 66,
+    "features": [
+      "near Technion",
+      "balcony",
+      "shared parking",
+      "student rental"
+    ],
+    "summary": "3 room Neve Shaanan apartment near Technion with balcony and shared parking.",
+    "description": "3 room apartment in Haifa Neve Shaanan, 66 sqm, with balcony and shared parking. Close to Technion routes and student rental demand."
+  },
+  {
+    "id": "L804",
+    "property_type": "apartment",
+    "location": "Jerusalem - Givat Mordechai",
+    "price": "1,180,000",
+    "rooms": 2,
+    "size_sqm": 48,
+    "features": [
+      "near campus",
+      "furnished",
+      "small balcony",
+      "older building"
+    ],
+    "summary": "2 room Givat Mordechai apartment near campus, furnished with small balcony.",
+    "description": "Small furnished 2 room apartment in Jerusalem Givat Mordechai, 48 sqm, near campus and bus routes. Older building, small balcony, suitable for student-oriented rental."
+  },
+  {
+    "id": "L901",
+    "property_type": "apartment",
+    "location": "Jerusalem - Katamon",
+    "price": "1,350,000",
+    "rooms": 3,
+    "size_sqm": 72,
+    "features": [
+      "needs renovation",
+      "old kitchen",
+      "central location",
+      "no elevator"
+    ],
+    "summary": "3 room Katamon apartment needing renovation with old kitchen and central location.",
+    "description": "3 room apartment in Katamon, Jerusalem, 72 sqm, central location but needs renovation. Old kitchen, basic bathroom and no elevator."
+  },
+  {
+    "id": "L902",
+    "property_type": "apartment",
+    "location": "Haifa - Hadar",
+    "price": "760,000",
+    "rooms": 3,
+    "size_sqm": 68,
+    "features": [
+      "needs renovation",
+      "high ceilings",
+      "old bathroom",
+      "walk-up"
+    ],
+    "summary": "3 room Hadar apartment needing renovation with high ceilings.",
+    "description": "Older 3 room apartment in Haifa Hadar, 68 sqm, high ceilings and original flooring. Needs bathroom and kitchen renovation; walk-up building."
+  },
+  {
+    "id": "L903",
+    "property_type": "apartment",
+    "location": "Tel Aviv - South",
+    "price": "1,690,000",
+    "rooms": 2.5,
+    "size_sqm": 60,
+    "features": [
+      "needs cosmetic work",
+      "ground floor",
+      "small yard",
+      "rising area"
+    ],
+    "summary": "2.5 room south Tel Aviv ground-floor apartment needing cosmetic work.",
+    "description": "Ground-floor 2.5 room apartment in south Tel Aviv, 60 sqm, with small yard. Needs cosmetic work but located in an area with active redevelopment."
+  },
+  {
+    "id": "L904",
+    "property_type": "apartment",
+    "location": "Bat Yam",
+    "price": "1,050,000",
+    "rooms": 3,
+    "size_sqm": 75,
+    "features": [
+      "old building",
+      "needs kitchen refresh",
+      "near transit",
+      "parking not registered"
+    ],
+    "summary": "3 room Bat Yam apartment in older building needing kitchen refresh.",
+    "description": "3 room apartment in Bat Yam, 75 sqm, older building near transit. Kitchen needs refresh, parking is available in the area but not registered to the unit."
+  },
+  {
+    "id": "L1001",
+    "property_type": "apartment",
+    "location": "Eilat - Hotel Area",
+    "price": "1,050,000",
+    "rooms": 2,
+    "size_sqm": 60,
+    "features": [
+      "pool access",
+      "short-term rental permit",
+      "furnished",
+      "near hotels"
+    ],
+    "summary": "2 room furnished Eilat apartment with pool access and short-term rental permit.",
+    "description": "Furnished 2 room apartment in Eilat hotel area, 60 sqm, with shared pool access and a short-term rental permit noted in the listing materials."
+  },
+  {
+    "id": "L1002",
+    "property_type": "apartment",
+    "location": "Tiberias - Lakefront",
+    "price": "920,000",
+    "rooms": 2,
+    "size_sqm": 54,
+    "features": [
+      "lake view",
+      "furnished",
+      "vacation rental",
+      "older complex"
+    ],
+    "summary": "2 room Tiberias lakefront apartment with lake view and vacation rental use.",
+    "description": "2 room furnished apartment near the Tiberias lakefront, 54 sqm, with lake view and vacation rental use. Older complex with seasonal demand."
+  },
+  {
+    "id": "L1003",
+    "property_type": "apartment",
+    "location": "Netanya - Beach Area",
+    "price": "1,580,000",
+    "rooms": 3,
+    "size_sqm": 78,
+    "features": [
+      "near beach",
+      "balcony",
+      "furnished",
+      "managed building"
+    ],
+    "summary": "3 room furnished Netanya beach-area apartment with balcony and managed building.",
+    "description": "Furnished 3 room apartment in Netanya beach area, 78 sqm, with balcony and managed building services. Suitable for occasional owner use or rental strategy subject to local rules."
+  },
+  {
+    "id": "L1004",
+    "property_type": "apartment",
+    "location": "Eilat - Residential Quarter",
+    "price": "980,000",
+    "rooms": 2,
+    "size_sqm": 58,
+    "features": [
+      "furnished",
+      "near beach",
+      "balcony",
+      "no pool"
+    ],
+    "summary": "2 room furnished Eilat apartment near beach with balcony but no pool.",
+    "description": "Compact furnished 2 room apartment in Eilat residential quarter, 58 sqm, near beach access with balcony. No pool, lower running costs than resort complexes."
+  }
+]

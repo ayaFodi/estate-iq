@@ -1,0 +1,30 @@
+# Local development only — Docker images install per-service requirements.txt
+streamlit
+requests
+python-dotenv
+groq
+pandas
+pillow
+langgraph
+langchain-google-genai==2.1.12
+langsmith
+scikit-learn
+torch
+torchvision
+
+# guardrails_service (FastAPI sidecar — run separately from app.py)
+nemoguardrails==0.18.0
+fastapi
+uvicorn[standard]
+httpx
+pytest
+
+# rag_service (FastAPI sidecar — run separately from app.py)
+pyyaml
+langchain-core
+langchain-community
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+chromadb
+llama-cpp-python

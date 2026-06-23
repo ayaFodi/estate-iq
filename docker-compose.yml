@@ -1,0 +1,57 @@
+services:
+  streamlit_app:
+    build:
+      context: .
+      dockerfile: Dockerfile.streamlit
+    image: ${DOCKERHUB_USER}/realestate-streamlit:${IMAGE_TAG:-latest}
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    restart: unless-stopped
+
+  guardrails_service:
+    build: ./guardrails_service
+    image: ${DOCKERHUB_USER}/realestate-guardrails:${IMAGE_TAG:-latest}
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      GOOGLE_API_KEY: ${GOOGLE_API_KEY}
+    restart: unless-stopped
+
+  inference_service:
+    build:
+      context: .
+      dockerfile: inference_service/Dockerfile
+    image: ${DOCKERHUB_USER}/realestate-inference:${IMAGE_TAG:-latest}
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env
+    environment:
+      INFERENCE_CHECKPOINT: /app/training/checkpoints/best.pt
+      INFERENCE_CLASS_MAPS: /app/training/class_maps.json
+      INFERENCE_DEVICE: ${INFERENCE_DEVICE:-cpu}
+    volumes:
+      - ./data/test:/app/data/test:ro
+      - ./training/checkpoints:/app/training/checkpoints:ro
+    restart: unless-stopped
+
+  rag_service:
+    build: ./rag_service
+    image: ${DOCKERHUB_USER}/realestate-rag:${IMAGE_TAG:-latest}
+    ports:
+      - "8002:8002"
+    env_file:
+      - .env
+    environment:
+      RAG_MODEL_PATH: ${RAG_MODEL_PATH:-/models/model.gguf}
+      RAG_CHROMA_DIR: ${RAG_CHROMA_DIR:-chroma_db}
+      RAG_N_CTX: ${RAG_N_CTX:-8192}
+      RAG_N_THREADS: ${RAG_N_THREADS:-4}
+    volumes:
+      - ./rag_service/chroma_db:/app/chroma_db
+      - ${RAG_MODELS_HOST_PATH:-/opt/models}:/models:ro
+    restart: unless-stopped

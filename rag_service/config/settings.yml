@@ -1,0 +1,37 @@
+# RAG Service configuration.
+#
+# Paths are resolved relative to the service root (rag_service/) unless absolute.
+
+embeddings:
+  # HuggingFace sentence-transformer used to embed listings and the incoming query.
+  model: sentence-transformers/all-MiniLM-L6-v2
+
+vector_store:
+  # Persistent ChromaDB directory (git-ignored) created by scripts/populate_chroma.py.
+  # Can be overridden with RAG_CHROMA_DIR.
+  persist_directory: chroma_db
+  collection_name: property_listings
+  # Number of similar past listings to retrieve.
+  # Can be overridden with RAG_TOP_K.
+  top_k: 3
+  # Normalized similarity threshold (0..1). Results below this are discarded.
+  # Can be overridden with RAG_MIN_SIMILARITY_SCORE.
+  min_similarity_score: 0.50
+
+llm:
+  # Llama.cpp GGUF model file is the official generator for the insight text.
+  # Current local smoke-test model: Llama-3.2-1B-Instruct-Q4_K_M.gguf.
+  # For stronger prompt-following on EC2, replace it with a larger GGUF such as
+  # Mistral 7B Instruct Q4_K_M or Llama 3 8B Instruct Q4_K_M.
+  # The file is git-ignored (*.gguf) and never committed.
+  # Can be overridden with RAG_MODEL_PATH.
+  model_path: models/model.gguf
+  # Can be overridden with RAG_N_CTX.
+  n_ctx: 4096
+  # Can be overridden with RAG_MAX_TOKENS.
+  max_tokens: 512
+  # Can be overridden with RAG_TEMPERATURE.
+  temperature: 0.2
+  # Number of threads; null lets llama.cpp decide.
+  # Can be overridden with RAG_N_THREADS.
+  n_threads: null

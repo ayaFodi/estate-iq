@@ -1,0 +1,7 @@
+# Docker only — local development uses the project root requirements.txt:
+#   pip install -r requirements.txt
+nemoguardrails==0.18.0
+langchain-google-genai==2.1.12
+python-dotenv
+fastapi
+uvicorn[standard]

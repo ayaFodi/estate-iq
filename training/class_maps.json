@@ -1,0 +1,20 @@
+{
+  "room_types": [
+    "balcony",
+    "bathroom",
+    "bedroom",
+    "building_exterior",
+    "garden",
+    "kitchen_dining",
+    "living_room",
+    "not_real_estate"
+  ],
+  "condition_scores": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "not_real_estate_room_type_id": 7
+}

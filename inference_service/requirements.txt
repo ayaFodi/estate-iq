@@ -1,0 +1,10 @@
+# Docker only — local development uses the project root requirements.txt:
+#   pip install -r requirements.txt
+fastapi
+uvicorn[standard]
+python-dotenv
+requests
+pillow
+numpy
+pandas
+scikit-learn

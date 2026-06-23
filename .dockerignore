@@ -1,0 +1,39 @@
+# Virtual environments
+venv/
+**/.venv/
+**/.pytest_cache/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+.gitignore
+
+# Large / local-only data (data/test is mounted at runtime, not baked in)
+data/train/
+labeling/
+training/manifests/
+training/reports/
+training/checkpoints/
+*.pt
+*.pth
+
+# GGUF models — mounted from EC2 host at runtime
+*.gguf
+rag_service/models/
+
+# Chroma store — mounted at runtime
+rag_service/chroma_db/
+
+# Test images not needed in build context
+data/test/
+
+# IDE / OS
+.cursor/
+.vscode/
+.streamlit/

@@ -1,0 +1,36 @@
+# NeMo Guardrails configuration for the Property Triage guardrails service.
+#
+# The LLM below acts as the judge for the self-check input/output rails. It uses
+# Google Gemini (gemini-2.5-flash). Set the GOOGLE_API_KEY environment variable before
+# running the service. To use a different backend, replace the `models` block with one
+# of the commented alternatives and set the matching API key env var.
+
+models:
+  - type: main
+    engine: google_genai
+    model: gemini-2.5-flash
+    mode: chat
+
+  # --- OpenAI alternative (set OPENAI_API_KEY) ---
+  # - type: main
+  #   engine: openai
+  #   model: gpt-4o-mini
+
+  # --- Local Ollama alternative (no API key, runs locally) ---
+  # - type: main
+  #   engine: ollama
+  #   model: llama3
+  #   parameters:
+  #     base_url: http://localhost:11434
+
+rails:
+  input:
+    flows:
+      - self check input
+  output:
+    flows:
+      - self check output
+
+  dialog:
+    single_call:
+      enabled: false
